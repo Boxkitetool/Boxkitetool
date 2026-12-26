@@ -1,6 +1,6 @@
 # Boxkite
 
-Free online tools for files, links and marketing, made by TechPros Network in Noida, India. Works in any browser; most tools need no sign-up.
+Free online tools for files, links and marketing, made by Techpros Information Technologies Solutions Private Limited in Noida, India. Works in any browser; most tools need no sign-up.
 
 - [File converter](https://boxkite.tech/convert): PDF to Word, Word to PDF, images to PDF, merge, split, compress
 - [Short links and QR codes](https://boxkite.tech/short) with click stats
